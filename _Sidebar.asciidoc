@@ -1,6 +1,4 @@
-====
 .Home
-[%collapsible%open]
 ====
 . link:./.[Developer Home]
 ====
