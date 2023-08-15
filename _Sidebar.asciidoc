@@ -2,4 +2,9 @@
 [%collapsible]
 ====
 . link:./.[Developer Home]
-. link:./developer-guidelines[Developer Guidelines]
+====
+.WP1 (Developer Guidelines)
+[%collapsible]
+====
+. link:./developer-workflow[Developer Workflow]
+. link:./coding-guidelines[Coding guidelines]
