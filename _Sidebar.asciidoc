@@ -4,7 +4,7 @@
 . link:./.[Developer Home]
 ====
 .Developer Guidelines
-[%collapsible]
+[%collapsible%open]
 ====
 . link:./developer-workflow[Developer Workflow]
 . link:./coding-guidelines[Coding guidelines]
