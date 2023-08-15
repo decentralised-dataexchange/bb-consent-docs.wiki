@@ -1,5 +1,3 @@
-# Developer Workflow
-
 ## Overview
 
 Main branch is called `master`, containing the latest stable release, which has already been or is in queue to be deployed to production.
