@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 Main branch is called `master`, containing the latest stable release, which has already been or is in queue to be deployed to production.
 
@@ -8,9 +8,9 @@ Topic branches must be merged into `master` as soon as possible but not longer t
 
 Deploy to a live system is done automatically on every push. *@todo add link to details page*
 
-## Branches
+# Branches
 
-### Topic branches (features and bug fixes)
+## Topic branches (features and bug fixes)
 
 Topic branches need to be branched off `master` and named `type/short-name`, where type is `feature` or `fix`.
 
@@ -20,13 +20,13 @@ If applicable, branch name should also contain GitHub issue ID, for example `fix
 
 When pushed to remote, `topic` branch is automatically deployed to an isolated production system.
 
-### Master branch
+## Master branch
 
 `master` branch contains all the changes as defined by [Definition Of Done](dod.md). Topic branches need to be merged with fast forwarding.
 
 When pushed to remote, `master` branch is automatically deployed to a staging environment.
 
-## Commit message
+# Commit message
 
 Commit message should be formatted as following.
 
@@ -62,7 +62,7 @@ If you are using `vim`, add the following to your `.vimrc` for a visual represen
 autocmd Filetype gitcommit set textwidth=72
 ```
 
-## Useful git settings
+# Useful git settings
 
 Following configuration should be in your `$HOME/.gitconfig`:
 
@@ -89,9 +89,9 @@ Following configuration should be in your `$HOME/.gitconfig`:
 
 The most useful alias is `git fap` which fetches the changes from all remotes and at the same time prunes your local copy.
 
-## git workflow
+# git workflow
 
-### 1. Create a topic branch
+## 1. Create a topic branch
 
 Create and check out a new local branch where you will do your work.
 
@@ -105,7 +105,7 @@ When pushing the branch for the first time, ensure correct tracking is set up:
 $ git push -u origin <topic-branch>
 ```
 
-### 2. Keep topic branch up-to-date
+## 2. Keep topic branch up-to-date
 
 When changes have been pushed to `master` branch, ensure your topic branch is up-to-date.
 
@@ -115,11 +115,11 @@ $ git checkout <topic-branch>
 $ git rebase origin/master
 ```
 
-### 3. Code, test, ...
+## 3. Code, test, ...
 
 ... do your best :)
 
-### 4. Commit the changes
+## 4. Commit the changes
 
 Changes should be grouped into logical commits. Refer to above [commit message](#commit-message) for details.
 
@@ -128,7 +128,7 @@ $ git add -p # only for existing files, when adding a file, use git add <file>
 $ git commit
 ```
 
-### 5. Push the changes
+## 5. Push the changes
 
 Changes should be pushed to a correct origin branch:
 
@@ -142,7 +142,7 @@ You may need to force push your topic-branch.
 $ git push -fu origin <topic-branch>
 ```
 
-### 6. Open a pull request
+## 6. Open a pull request
 
 When the changes in your branch are completed, a pull request has to be opened on GitHub.
 
@@ -155,11 +155,11 @@ $ git rebase origin/master
 $ git push -fu origin <topic-branch>
 ```
 
-### 7. Code review
+## 7. Code review
 
 See [Code Review](codereview.md) for details.
 
-### 8. Merging the code into master
+## 8. Merging the code into master
 
 Pull request author can merge the code after his PR got at least 2 thumb-ups (:+1:) from reviewers. After a successful code review, `topic` branch is merged into `master`. Merging **MUST NOT** be done through the GitHub's web interface, but rather via your command line applying below commands.
 
