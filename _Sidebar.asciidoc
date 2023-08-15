@@ -3,7 +3,7 @@
 ====
 . link:./.[Developer Home]
 ====
-.WP1 (Developer Guidelines)
+.Developer Guidelines
 [%collapsible]
 ====
 . link:./developer-workflow[Developer Workflow]
