@@ -1,5 +1,5 @@
 .Home
-[%collapsible]
+[%collapsible%open]
 ====
 . link:./.[Developer Home]
 ====
