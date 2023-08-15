@@ -3,7 +3,7 @@
 ====
 . link:./.[Consent BB Dev Home]
 ====
-.Developer-Docs (Developer Docs)
+.DevDocs (Developer Docs)
 [%collapsible]
 ====
 . link:./developer-workflow[Developer Workflows]
