@@ -1,4 +1,4 @@
-![image](https://github.com/decentralised-dataexchange/consent-dev-docs/assets/455274/9fa7b498-8d8f-4524-8b40-8da37909b936)
+![image](https://github.com/decentralised-dataexchange/consent-dev-docs/assets/455274/378e9d19-58ac-4284-a794-478ede5187eb)
 
 This is used for all developers of Consent BB to share guidelines etc. 
 
