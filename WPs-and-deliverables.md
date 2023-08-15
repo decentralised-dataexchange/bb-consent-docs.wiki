@@ -9,7 +9,7 @@ Lal Chandran / David Goodman
 August 1, 2023 - September 1, 2023
 
 ## Deliverables:
-D2.1: SW Specification Document with architecture
+D2.1: SW Specification document with architecture
 D2.2: All key wireframes
 D2.3: Test plan and strategy
 
