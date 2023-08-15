@@ -5,10 +5,10 @@ Summary of all work packages and deliverables
 ## Responsible
 Lal Chandran / David Goodman
 
-##Timeline: August 1, 2023 - September 1, 2023
+## Timeline
+August 1, 2023 - September 1, 2023
 
 ## Deliverables:
-
 D2.1: SW Specification Document with architecture
 D2.2: All key wireframes
 D2.3: Test plan and strategy
