@@ -1,6 +1,3 @@
-.Home
-[%collapsible%open]
-====
 . link:./.[Developer Home]
 ====
 .Developer Guidelines
