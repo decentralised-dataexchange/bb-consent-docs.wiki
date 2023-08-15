@@ -22,7 +22,7 @@ When pushed to remote, `topic` branch is automatically deployed to an isolated p
 
 ## Master branch
 
-`master` branch contains all the changes as defined by [Definition Of Done](dod.md). Topic branches need to be merged with fast forwarding.
+`master` branch contains all the changes as defined by [Definition Of Done](https://sites.google.com/a/scrumplop.org/published-patterns/value-stream/definition-of-done). Topic branches need to be merged with fast forwarding.
 
 When pushed to remote, `master` branch is automatically deployed to a staging environment.
 
