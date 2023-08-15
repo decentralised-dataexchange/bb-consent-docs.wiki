@@ -21,10 +21,58 @@ Responsible: George Padayatti / Milan Joseph
 
 Timeline: August 20, 2023 - November 15, 2023
 
-Deliverables
+Deliverables:
 * D3.1.1 Developer documentation
 * D3.1.2 Test protocols
 
 Proposed ITU review date
 * November 8, 2023
+
+# WP03b: Testing - Consent BB microservice
+
+Responsible: Kashish Malik / George Padayatti
+
+Timeline: August 20, 2023 - November 15, 2023
+
+Deliverables:
+* D3.2.1 Test results (against the specification delivered in WP02)
+* D3.2.2 Validation protocol
+
+# WP04: Verification and validation - Consent BB microservice
+
+Responsible: David Goodman/ Philippe Page
+
+Timeline: November 1, 2023 - December 15, 2023
+
+Deliverables:
+* D4 Verification and validation results (against protocol in WP03)
+ 
+# WP05: Sandbox integration - Consent BB microservice
+
+Responsible: David Goodman/ George Padayatti
+
+Timeline: December 20, 2023 - February 15, 2024
+
+Deliverables:
+* D5.1: Alignment document
+* D5.2: Sandbox user documentation
+
+Proposed ITU review date: February 8, 2024
+
+# WP06: Training - Consent BB microservice
+
+Responsible:  David Goodman/ Lotta Lundin
+
+Timeline: Jan 15, 2024 - March 15, 2024
+
+# Deliverables:
+D6.1: Training manual
+D6.2: Training sessions
+
+Proposed ITU training dates:
+* 4th, 5th and 6th March 2023
+* Back-Up: 7th and 8th March 2023
+
+
+
 
