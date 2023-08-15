@@ -4,13 +4,13 @@
 . link:./.[Consent BB Dev Home]
 ====
 .Developer Docs
-[%collapsible]
+[%collapsible%open]
 ====
 . link:./developer-workflow[Developer Workflows]
 . link:./developer-guidlines[Developer Guidlines]
 ====
 .Project Deliverables
-[%collapsible]
+[%collapsible%open]
 ====
 . link:./wps-and-deliverables[WPs and Deliverables]
 ====
