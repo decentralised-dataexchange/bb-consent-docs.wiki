@@ -1,5 +1,5 @@
 .Home
 [%collapsible]
 ====
-. link:./.[Govstack Consent BB Developer Home]
+. link:./.[Developer Home]
 . link:./developer-guidelines[Developer Guidelines]
