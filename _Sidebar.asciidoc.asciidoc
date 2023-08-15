@@ -13,4 +13,6 @@
 [%collapsible%open]
 ====
 . link:./wps-and-deliverables[WPs and Deliverables]
+. link:./release-guidelines[Release Guidelines]
+
 ====
