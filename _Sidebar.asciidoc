@@ -7,7 +7,7 @@
 [%collapsible%open]
 ====
 . link:./developer-workflow[Developer Workflow]
-. link:./coding-guidelines[Coding guidelines]
+. link:./coding-guidelines[Coding Guidelines]
 ====
 .Project Deliverables
 [%collapsible%open]
