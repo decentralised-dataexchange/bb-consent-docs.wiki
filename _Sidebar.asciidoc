@@ -8,3 +8,8 @@
 ====
 . link:./developer-workflow[Developer Workflow]
 . link:./coding-guidelines[Coding guidelines]
+====
+.Project Deliverables
+[%collapsible%open]
+====
+. link:./workpackages-and-deliverables[Workpages and Deliverables]
