@@ -9,7 +9,7 @@
 . link:./developer-workflow[Developer Workflows]
 . link:./developer-guidelines[Developer Guidelines]
 ====
-.Project Deliverables
+.Project Management
 [%collapsible%open]
 ====
 . link:./wps-and-deliverables[WPs and Deliverables]
