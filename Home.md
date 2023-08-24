@@ -9,4 +9,8 @@ Here are the reference links are:
 * [Govstack Home](https://www.govstack.global/)
 * [Govstack Simulation](https://simulation.govstack.global/)
 
+The project management dashboards are as given:
+* [Consent BB Overall Project Management - Trello Board](https://trello.com/b/TXaUXopL/itu)
+* [Consent BB Development Project - GitHub Dashboard](https://github.com/orgs/decentralised-dataexchange/projects/13)
+
 
