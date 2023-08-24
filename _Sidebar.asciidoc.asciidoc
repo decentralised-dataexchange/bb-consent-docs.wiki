@@ -14,5 +14,7 @@
 ====
 . link:./wps-and-deliverables[WPs and Deliverables]
 . link:./release-guidelines[Release Guidelines]
+. https://trello.com/b/TXaUXopL/itu[Overall Consent BB Project Management]
+. https://github.com/orgs/decentralised-dataexchange/projects/13[Development Project Dashboard]
 
 ====
