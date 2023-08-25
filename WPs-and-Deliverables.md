@@ -7,9 +7,9 @@ Responsible: Lal Chandran / David Goodman
 Timeline: August 1, 2023 - September 1, 2023
 
 Deliverables:
-* D2.1: SW Specification document with architecture
+* [D2.1: SW Specification document with architecture](https://docs.google.com/document/d/1xmpUPBRX50YZLpo-AEb5KhmA7z9csdreQp2bWUuWIQA/edit?usp=sharing)
 * D2.2: All key wireframes
-* D2.3: Test plan and strategy
+* [D2.3: Test plan and strategy](https://docs.google.com/document/d/1xmpUPBRX50YZLpo-AEb5KhmA7z9csdreQp2bWUuWIQA/edit?usp=sharing)
 
 Proposed ITU review dates for D2.1:
 * Draft: 23-Aug
