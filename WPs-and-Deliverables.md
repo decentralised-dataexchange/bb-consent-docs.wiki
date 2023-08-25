@@ -6,7 +6,7 @@ Responsible: Lal Chandran / David Goodman
 
 Timeline: August 1, 2023 - September 1, 2023
 
-Deliverables:
+Deliverables (Requires access permission):
 * [D2.1: SW Specification document with architecture](https://docs.google.com/document/d/1xmpUPBRX50YZLpo-AEb5KhmA7z9csdreQp2bWUuWIQA/edit?usp=sharing)
 * D2.2: All key wireframes
 * [D2.3: Test plan and strategy](https://docs.google.com/document/d/1xmpUPBRX50YZLpo-AEb5KhmA7z9csdreQp2bWUuWIQA/edit?usp=sharing)
