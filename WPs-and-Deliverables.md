@@ -1,4 +1,4 @@
-The summary of all work packages and deliverables are as below.
+The summary of all work packages and deliverables is as below.
 
 # WP02: Design - Consent BB microservice
 
@@ -12,7 +12,7 @@ Deliverables (Requires access permission):
 * [D2.3: Test plan and strategy](https://docs.google.com/document/d/1xmpUPBRX50YZLpo-AEb5KhmA7z9csdreQp2bWUuWIQA/edit?usp=sharing)
 
 Proposed ITU review dates for D2.1:
-* Draft: 23-Aug
+* Draft: 23-Aug: **DONE**
 * v1.0: 28-Aug (Internal review)
 * v2.0: 01-Sep (Milestone delivery)
 
