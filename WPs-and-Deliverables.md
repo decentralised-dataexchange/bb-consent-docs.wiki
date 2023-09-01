@@ -13,7 +13,7 @@ Deliverables (Requires access permission):
 
 Proposed ITU review dates for D2.1:
 * Draft: 23-Aug: **DONE**
-* v1.0: 28-Aug (Internal review)
+* v1.0: 28-Aug (Internal review) **DONE**
 * v2.0: 01-Sep (Milestone delivery)
 
 # WP03a: Development - Consent BB microservice
