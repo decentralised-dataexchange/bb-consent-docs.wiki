@@ -8,6 +8,7 @@
 ====
 . link:./developer-workflow[Developer Workflows]
 . link:./developer-guidelines[Developer Guidelines]
+. link:https://consent-bb-swagger.igrant.io/[API specifications]
 ====
 .Project Management
 [%collapsible%open]
