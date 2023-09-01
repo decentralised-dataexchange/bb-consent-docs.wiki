@@ -13,4 +13,5 @@ The project management dashboards are as given:
 * [Consent BB Overall Project Management - Trello Board](https://trello.com/b/TXaUXopL/itu)
 * [Consent BB Development Project - GitHub Dashboard](https://github.com/orgs/decentralised-dataexchange/projects/13)
 
-
+Developer documents are as given:
+* [Govstack Consent BB API Specification](https://consent-bb-swagger.igrant.io/)
