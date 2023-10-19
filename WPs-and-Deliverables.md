@@ -26,8 +26,10 @@ Deliverables:
 * [D3.1.1 Developer documentation](https://docs.google.com/document/d/14BKXlKj8F30E9OsQainiUuZlz0285XxdoFQAmZ4TKwE/edit?usp=sharing)
 * [D3.1.2 Test protocols](https://docs.google.com/spreadsheets/d/1JW5Zp08Bq1pFr69f8ZlRcmzkIHSVmV2VV5Yqs2n_39s/edit?usp=sharing)
 
-Proposed ITU review date
-* November 8, 2023
+Proposed ITU review dates:
+* Draft: 01-Nov: **IN PROGRESS**
+* v1.0: 08-Nov (Internal review) **ONGOING**
+* v2.0: 15-Nov (Formal delivery)
 
 # WP03b: Testing - Consent BB microservice
 
@@ -39,8 +41,10 @@ Deliverables:
 * D3.2.1 Test results
 * D3.2.2 Validation protocol
 
-Proposed ITU review date
-* November 15, 2023
+Proposed ITU review dates: 
+* Draft: 01-Nov: **STARTED**
+* v1.0: 08-Nov (Internal review) **ONGOING**
+* v2.0: 15-Nov (Formal delivery)
 
 # WP04: Verification and validation - Consent BB microservice
 
