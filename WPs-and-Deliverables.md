@@ -23,8 +23,8 @@ Responsible: George Padayatti / Milan Joseph
 Timeline: August 20, 2023 - November 15, 2023
 
 Deliverables:
-* D3.1.1 Developer documentation
-* D3.1.2 Test protocols
+* [D3.1.1 Developer documentation](https://docs.google.com/document/d/14BKXlKj8F30E9OsQainiUuZlz0285XxdoFQAmZ4TKwE/edit?usp=sharing)
+* [D3.1.2 Test protocols](https://docs.google.com/spreadsheets/d/1JW5Zp08Bq1pFr69f8ZlRcmzkIHSVmV2VV5Yqs2n_39s/edit?usp=sharing)
 
 Proposed ITU review date
 * November 8, 2023
@@ -36,8 +36,11 @@ Responsible: Kashish Malik / George Padayatti
 Timeline: August 20, 2023 - November 15, 2023
 
 Deliverables:
-* D3.2.1 Test results (against the specification delivered in WP02)
+* D3.2.1 Test results
 * D3.2.2 Validation protocol
+
+Proposed ITU review date
+* November 15, 2023
 
 # WP04: Verification and validation - Consent BB microservice
 
