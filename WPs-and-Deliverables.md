@@ -38,7 +38,7 @@ Responsible: Kashish Malik / George Padayatti
 Timeline: August 20, 2023 - November 15, 2023
 
 Deliverables:
-* D3.2.1 Test results
+* [D3.2.1 Test results](https://docs.google.com/spreadsheets/d/1JW5Zp08Bq1pFr69f8ZlRcmzkIHSVmV2VV5Yqs2n_39s/edit?usp=sharing)
 * D3.2.2 Validation protocol
 
 Proposed ITU review dates: 
