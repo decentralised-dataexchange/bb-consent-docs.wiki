@@ -1,6 +1,6 @@
 ![image](https://github.com/decentralised-dataexchange/consent-dev-docs/assets/455274/378e9d19-58ac-4284-a794-478ede5187eb)
 
-This is used for all developers of Consent BB to share guidelines, etc. The pages and sidebars on the right provide relevant project documentation. The project is part of an ITU contract to deliver a Consent Building Block for Govstack based on Govstack specifications. 
+This is used for all developers of Consent BB to share guidelines, etc. The pages and sidebars on the right provide relevant project documentation. The project is part of an ITU contract project to deliver Consent BB as per Govstack specifications. 
 
 Here are the reference links are:
 * [Govstack Consent BB](https://govstack.gitbook.io/bb-consent/)
