@@ -50,7 +50,7 @@ Proposed ITU review dates:
 
 Responsible: David Goodman/ Philippe Page
 
-Timeline: November 1, 2023 - December 15, 2023
+Timeline: November 15, 2023 - December 15, 2023
 
 Deliverables:
 * D4 Verification and validation results (against protocol in WP03)
