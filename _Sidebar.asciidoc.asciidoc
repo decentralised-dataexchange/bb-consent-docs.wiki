@@ -3,11 +3,11 @@
 ====
 . link:./.[Consent BB Dev Home]
 ====
-.Developer Docs
+.Documentations
 [%collapsible%open]
 ====
-. link:./developer-workflow[Developer Workflows]
-. link:./developer-guidelines[Developer Guidelines]
+. link:./developer-documentation[External Develop Documentation]
+. link:./developer-workflow[Contribution Guidelines and Workflows]
 . link:https://consent-bb-swagger.igrant.io/[API specifications]
 ====
 .Project Management
