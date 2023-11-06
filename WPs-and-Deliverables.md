@@ -24,7 +24,7 @@ Timeline: August 20, 2023 - November 15, 2023
 
 Deliverables:
 * [D3.1.1 Developer documentation](https://docs.google.com/document/d/14BKXlKj8F30E9OsQainiUuZlz0285XxdoFQAmZ4TKwE/edit?usp=sharing)
-* [D3.1.2 Test protocols](https://docs.google.com/spreadsheets/d/1JW5Zp08Bq1pFr69f8ZlRcmzkIHSVmV2VV5Yqs2n_39s/edit?usp=sharing)
+* [D3.1.2 Test protocols](https://docs.google.com/spreadsheets/d/1sE--ZG9iRKihvomroFiwSKKVPADvMF01ylQXyel_lu8/edit?usp=sharing)
 
 Proposed ITU review dates:
 * Draft: 01-Nov: **WORK IN PROGRESS**
