@@ -7,7 +7,7 @@
 [%collapsible%open]
 ====
 . link:./developer-documentation[External Develop Documentation]
-. link:./developer-workflow[Contribution Guidelines and Workflows]
+. link:./Contribution-Guidelines-and-Workflows[Contribution Guidelines and Workflows]
 . link:https://consent-bb-swagger.igrant.io/[API specifications]
 ====
 .Project Management
