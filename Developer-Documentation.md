@@ -504,7 +504,6 @@ Consent may or may not be with data sharing. In cases where a DS (Data Source) n
 
 3. DS and DUS have deployed Consent BB: This is a combination of scenarios 1 and 2 where both parties store and manage consents. Only the DS screen is shown if the consent doesnt exist, and this is decided by the DUS application to ensure a seamless user experience. The DUS consent BB is updated based on the user interactions. Subsequent consents are managed by both parties (DS and DUS) using the privacy dashboard offline. An example is shown in Figure 4c.
 
-
 ## 5.1	Pre-registration workflow
 
 This section explains the end-user interaction when the client UI SDKs are integrated with the third-party applications (APPLICATION) during a pre-registration workflow. 
@@ -555,6 +554,7 @@ The steps in the post-registration workflow are below:
 
 This section explains how the application performs consent verification by fetching consent records for an individual from the Consent BB.
 
+<img src="https://github.com/decentralised-dataexchange/bb-consent-docs/assets/455274/b0e8b603-4bd1-4d65-ab4b-41ca87f2d88a.type" width=60%/>
 
 _Figure 08: Consent verification workflow_
 
@@ -603,7 +603,7 @@ PrivacyDashboard.showPrivacyDashboard().withApiKey(<API key>)
 
 ### A.2.2 Integration in iOS
 
-**Configuration: **Add the following code line inside the pod file to include bb-consent-ios-privacy-dashboard SDK.
+**Configuration:** Add the following code line inside the pod file to include bb-consent-ios-privacy-dashboard SDK.
 
 (Note: The following code snippet will automatically execute the latest version of the SDK, so there's no need to specify the SDK version number.)
 
@@ -611,7 +611,7 @@ PrivacyDashboard.showPrivacyDashboard().withApiKey(<API key>)
 pod 'PrivacyDashboardiOS'
 ```
 
-**Integration: **Add the following code inside the AppDelegate file to invoke Privacy Dashboard 
+**Integration:** Add the following code inside the AppDelegate file to invoke Privacy Dashboard 
 
 ```
 #import PrivacyDashboardiOS
@@ -627,18 +627,15 @@ All APIs are published at [https://consent-bb-swagger.igrant.io/](https://consen
 3. Import the downloaded openAPI spec to your Postman collection.
 4. Click View import settings as shown below.
 
-<p id="gdcalert19" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image13.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert20">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-![alt_text](images/image13.png "image_tooltip")
+**<IMAGE-01>**
 
 5. Choose “tags” that will organise APIs by tags in a proper manner.
 
-<p id="gdcalert20" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image14.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert21">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image14.png "image_tooltip")
+**<IMAGE-02>**
 
 6. Return to the previous screen and click import to import the APIs locally. You can now see the APIs grouped into tags, audit, config, onboard and service, as shown.
+
+**<IMAGE-03>**
 
 7. You can now continue testing the APIs against your local server by cloning the repo [git@github.com](mailto:git@github.com):decentralised-dataexchange/bb-consent-api.git locally. Please contact [support@igrant.io](mailto:support@igrant.io) to obtain the required configuration files that you need to use to get your local server up and running.
 
