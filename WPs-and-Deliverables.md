@@ -23,7 +23,7 @@ Responsible: George Padayatti / Milan Joseph
 Timeline: August 20, 2023 - November 15, 2023
 
 Deliverables:
-* [D3.1.1 Developer documentation](https://docs.google.com/document/d/14BKXlKj8F30E9OsQainiUuZlz0285XxdoFQAmZ4TKwE/edit?usp=sharing)
+* [D3.1.1 Developer documentation](https://docs.google.com/document/d/14BKXlKj8F30E9OsQainiUuZlz0285XxdoFQAmZ4TKwE/edit?usp=sharing) ([Wiki](https://github.com/decentralised-dataexchange/bb-consent-docs/wiki/developer-documentation))
 * [D3.1.2 Test protocols](https://docs.google.com/spreadsheets/d/1sE--ZG9iRKihvomroFiwSKKVPADvMF01ylQXyel_lu8/edit?usp=sharing)
 
 Proposed ITU review dates:
@@ -80,7 +80,4 @@ Deliverables:
 Proposed ITU training dates:
 * 4th, 5th and 6th March 2023
 * Back-Up: 7th and 8th March 2023
-
-
-
 
