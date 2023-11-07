@@ -343,7 +343,6 @@ Data sharing UI is a javascript package pluggable to an existing application to 
 ## 4.1 Privacy dashboard (Web client)
 
 These are ReactJS-based portals organisations can deploy for individuals once the data agreement models are defined in the admin dashboard. In the privacy dashboard, individuals can view all data agreements regardless of their lawful purposes. If the lawful purpose of processing defined in the data agreement is consent or legitimate use, they can opt in or out of the agreement at any time.
-
 ```
 Technology stack: React.js and Typescript
 Version - According to release guidelines here.
