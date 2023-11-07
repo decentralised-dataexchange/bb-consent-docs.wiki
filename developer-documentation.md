@@ -309,7 +309,6 @@ Now, follow the steps below to get the ConsentBB API server up and running:
 
 The server is up and running now locally at [https://api.bb-consent.dev/v2](https://api.bb-consent.dev/v2). You can use openAPIs (Refer to [Appendix B](#appendix-b-postman-api-collection-24)) or the admin dashboard (Refer to Chapter [3.2 Administrative Dashboard](#3-2-administrative-dashboard-11)) to interact with the Consent BB API server instance.
 
-
 ### 3.1.1 Keycloak
 
 Keycloak is an opensource tool for identity and access management. Consent BB leverages Keycloak for authentication of individuals and organisation admin. Keycloak instance is configured using the Kubernetes manifest files provided. You can use the trial keycloak instance or install a local instance from [https://www.keycloak.org/](https://www.keycloak.org/), as mentioned in prerequisites after step 2.
@@ -391,7 +390,6 @@ dependencies {
 }
 ```
 Maven:
-
 ```
 <dependency>
   <groupId>com.github.decentralised-dataexchange</groupId>
@@ -428,7 +426,6 @@ To enable Ask Me, we just need to add the following before the `start(this)`
 ```
 .enableAskMe()
 ```
-
 ## 4.3	Privacy dashboard - mobile SDK (iOS)
 
 The privacy dashboard is available as mobile SDKs (iOS) to manage consent for the individual. These support multiple languages, English being the default. 
@@ -451,7 +448,6 @@ The privacy dashboard is available as mobile SDKs (iOS) to manage consent for th
 ### 4.3.1	Configuration
 
 PrivacyDashboardiOS is available through [CocoaPods](https://cocoapods.org/pods/PrivacyDashboardiOS). To install it, simply add the following line to your Podfile:
-
 
 ```
 pod 'PrivacyDashboardiOS'
