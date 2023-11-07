@@ -554,7 +554,7 @@ The steps in the post-registration workflow are below:
 
 This section explains how the application performs consent verification by fetching consent records for an individual from the Consent BB.
 
-<img src="https://github.com/decentralised-dataexchange/bb-consent-docs/assets/455274/b0e8b603-4bd1-4d65-ab4b-41ca87f2d88a.type" width=60%/>
+<img src="https://github.com/decentralised-dataexchange/bb-consent-docs/assets/455274/59876e65-51ec-43dc-89e3-87ca410413d6.type" width=60%/>
 
 _Figure 08: Consent verification workflow_
 
@@ -617,7 +617,6 @@ pod 'PrivacyDashboardiOS'
 #import PrivacyDashboardiOS
 BBConsentPrivacyDashboardiOS.shared.show(organisationId: <Org ID>, apiKey: <API key>, userId: <User ID>)
 ```
-
 # Appendix B: Postman API collection
 
 All APIs are published at [https://consent-bb-swagger.igrant.io/](https://consent-bb-swagger.igrant.io/). If you wish to test it locally in Postman, follow the instructions below:
