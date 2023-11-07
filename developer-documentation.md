@@ -343,11 +343,13 @@ Data sharing UI is a javascript package pluggable to an existing application to 
 ## 4.1 Privacy dashboard (Web client)
 
 These are ReactJS-based portals organisations can deploy for individuals once the data agreement models are defined in the admin dashboard. In the privacy dashboard, individuals can view all data agreements regardless of their lawful purposes. If the lawful purpose of processing defined in the data agreement is consent or legitimate use, they can opt in or out of the agreement at any time.
+
 ```
 Technology stack: React.js and Typescript
 Version - According to release guidelines here.
 Repository: https://github.com/decentralised-dataexchange/bb-consent-privacy-dashboard
 ```
+
 ### 4.1.1 Deployment from admin dashboard
 
 The Consent BB admin dashboard provides functionality for the organisation admin to manage the privacy dashboard instance and see the deployment details. Organisation admin can deploy an instance of a privacy dashboard to a Kubernetes cluster. During deployment, it is possible to specify the docker image version to be deployed and the domain URL using which the privacy dashboard can be accessed from the internet.
