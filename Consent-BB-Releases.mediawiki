@@ -10,10 +10,10 @@ Note: This is a pre-release before the first major release on 15 November 2023.
 | 2023.8.2
 |-
 | colspan="2" | Consent BB Server
-| 2023.10.4
+| [https://github.com/decentralised-dataexchange/bb-consent-api/releases/tag/2023.10.4 2023.10.6]
 |-
 | colspan="2" | Admin Dashboard
-| [https://github.com/decentralised-dataexchange/bb-consent-api/releases/tag/2023.10.4 2023.10.6]
+| 2023.11.5
 |-
 ! rowspan="3" | Privacy Dashboard
 | WebClient
