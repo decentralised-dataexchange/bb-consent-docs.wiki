@@ -2,6 +2,7 @@
 [%collapsible%open]
 ====
 . link:./.[Consent BB Dev Home]
+. link:./.[Consent BB Releases]
 ====
 .Documentations
 [%collapsible%open]
