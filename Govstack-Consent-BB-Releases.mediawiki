@@ -1,20 +1,30 @@
+== Release 2023.11.1 (8-Nov-2023) ==
+
+Note: This is a pre-release before the first major release on 15 November 2023. 
+
 {| class="wikitable" style="font-size: 70%;"
-! rowspan="2" | OpenAPI Spec
-! rowspan="2" | Consent BB Server
-! rowspan="2" | Admin Dashboard
-! colspan="3" | Privacy Dashboard
-! rowspan="2" | Reference App (Data4Diabetes)
+! colspan="2" | Component
+! Value
 |-
-! WebClient
-! iOS
-! Android
-|-
+| colspan="2" | OpenAPI Spec
 | 2023.8.2
+|-
+| colspan="2" | Consent BB Server
 | 2023.10.4
+|-
+| colspan="2" | Admin Dashboard
 | [https://github.com/decentralised-dataexchange/bb-consent-api/releases/tag/2023.10.4 2023.10.6]
+|-
+! rowspan="3" | Privacy Dashboard
+| WebClient
 | NIL
+|-
+| iOS
 | 2023.11.6
-| 2023.11.1
+|-
+| Android
 | 2023.11.1
 |-
+| colspan="2" | Reference App (Data4Diabetes)
+| 2023.11.1
 |}
