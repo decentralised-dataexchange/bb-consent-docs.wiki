@@ -1,7 +1,5 @@
 {| class="wikitable" style="font-size: 70%;"
-! rowspan="2" | Release Date
-! rowspan="2" | Release Number
-! rowspan="2" | Consent BB OpenAPI Spec
+! rowspan="2" | OpenAPI Spec
 ! rowspan="2" | Consent BB Server
 ! rowspan="2" | Admin Dashboard
 ! colspan="3" | Privacy Dashboard
@@ -11,8 +9,6 @@
 ! iOS
 ! Android
 |-
-| 8-Nov 2023
-| 2023.11.1
 | 2023.8.2
 | 2023.10.4
 | [https://github.com/decentralised-dataexchange/bb-consent-api/releases/tag/2023.10.4 2023.10.6]
@@ -21,13 +17,4 @@
 | 2023.11.1
 | 2023.11.1
 |-
-| 15-Nov-2023
-| 2023.11.2
-| 2023.11.10
-| 2023.11.11
-| 2023.11.12
-| NIL
-| NIL
-| 2023.11.12
-| 2023.11.5
 |}
