@@ -1,4 +1,4 @@
-== Release 2023.11.1 (8-Nov-2023) ==
+== External Release 2023.11.1 (8-Nov-2023) ==
 
 Note: This is a pre-release before the first major release on 15 November 2023. 
 
