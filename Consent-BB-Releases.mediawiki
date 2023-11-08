@@ -7,24 +7,24 @@ Note: This is a pre-release before the first major release on 15 November 2023.
 ! Release Number
 |-
 | colspan="2" | OpenAPI Spec
-| 2023.8.2
+| [https://consent-bb-swagger.igrant.io/v2023.11.1/index.html 2023.11.1]
 |-
 | colspan="2" | Consent BB Server
 | [https://github.com/decentralised-dataexchange/bb-consent-api/releases/tag/2023.10.4 2023.10.6]
 |-
 | colspan="2" | Admin Dashboard
-| 2023.11.5
+| [https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard/releases/tag/2023.11.1 2023.11.1]
 |-
 ! rowspan="3" | Privacy Dashboard
 | WebClient
 | NIL
 |-
 | iOS
-| 2023.11.6
+| [https://github.com/decentralised-dataexchange/bb-consent-ios-privacy-dashboard/releases/tag/2023.11.6 2023.11.6]
 |-
 | Android
-| 2023.11.1
+| [https://github.com/decentralised-dataexchange/bb-consent-android-privacy-dashboard/releases/tag/2023.11.1 2023.11.1]
 |-
 | colspan="2" | Reference App (Data4Diabetes)
-| 2023.11.1
+| [https://github.com/decentralised-dataexchange/data4diabetes-app/releases/tag/2023.11.1 2023.11.1]
 |}
