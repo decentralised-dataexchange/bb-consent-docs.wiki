@@ -2,7 +2,7 @@
 [%collapsible%open]
 ====
 . link:./.[Consent BB Dev Home]
-. link:./.[Consent BB Releases]
+. link:./govstack-consent-bb-releases[Consent BB Releases]
 ====
 .Documentations
 [%collapsible%open]
