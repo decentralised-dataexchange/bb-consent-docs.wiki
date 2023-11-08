@@ -23,12 +23,12 @@ Responsible: George Padayatti / Milan Joseph
 Timeline: August 20, 2023 - November 15, 2023
 
 Deliverables:
-* [D3.1.1 Developer documentation](https://docs.google.com/document/d/14BKXlKj8F30E9OsQainiUuZlz0285XxdoFQAmZ4TKwE/edit?usp=sharing) ([Wiki](https://github.com/decentralised-dataexchange/bb-consent-docs/wiki/developer-documentation))
+* [D3.1.1 Developer documentation](https://docs.google.com/document/d/14BKXlKj8F30E9OsQainiUuZlz0285XxdoFQAmZ4TKwE/edit?usp=sharing) ([Online version](https://github.com/decentralised-dataexchange/bb-consent-docs/wiki/developer-documentation))
 * [D3.1.2 Test protocols](https://docs.google.com/spreadsheets/d/1sE--ZG9iRKihvomroFiwSKKVPADvMF01ylQXyel_lu8/edit?usp=sharing)
 
 Proposed ITU review dates:
-* Draft: 01-Nov: **WORK IN PROGRESS**
-* v1.0: 08-Nov (Internal review)
+* Draft: 01-Nov: COMPLETE
+* v1.0: 08-Nov **DONE**
 * v2.0: 15-Nov (Formal delivery)
 
 # WP03b: Testing - Consent BB microservice
