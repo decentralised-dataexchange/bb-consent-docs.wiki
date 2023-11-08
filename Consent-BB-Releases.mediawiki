@@ -19,10 +19,10 @@ Note: This is a pre-release before the first major release on 15 November 2023.
 | WebClient
 | NIL
 |-
-| iOS
+| iOS SDK
 | [https://github.com/decentralised-dataexchange/bb-consent-ios-privacy-dashboard/releases/tag/2023.11.6 2023.11.6]
 |-
-| Android
+| Android SDK
 | [https://github.com/decentralised-dataexchange/bb-consent-android-privacy-dashboard/releases/tag/2023.11.1 2023.11.1]
 |-
 | colspan="2" | Reference App (Data4Diabetes)
