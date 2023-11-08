@@ -4,7 +4,7 @@ Note: This is a pre-release before the first major release on 15 November 2023.
 
 {| class="wikitable" style="font-size: 70%;"
 ! colspan="2" | Component
-! Value
+! Release Number
 |-
 | colspan="2" | OpenAPI Spec
 | 2023.8.2
