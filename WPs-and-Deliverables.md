@@ -42,8 +42,8 @@ Deliverables:
 * D3.2.2 Validation protocol
 
 Proposed ITU review dates: 
-* Draft: 01-Nov: **STARTED**
-* v1.0: 08-Nov (Internal review)
+* Draft: 01-Nov: **DONE**
+* v1.0: 08-Nov (Internal review) **DONE**
 * v2.0: 15-Nov (Formal delivery)
 
 # WP04: Verification and validation - Consent BB microservice
