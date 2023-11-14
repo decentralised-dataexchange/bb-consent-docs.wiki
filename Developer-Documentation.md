@@ -1,4 +1,4 @@
-# GovStack Consent BB - Developer documentation
+# GovStack Consent BB - Developer Documentation
 
 **Version** 1.1
 
