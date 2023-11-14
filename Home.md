@@ -2,7 +2,7 @@
   <tr>
     <!-- Adjust the width here as needed -->
     <td width="20%"><img src="https://github.com/decentralised-dataexchange/consent-dev-docs/assets/455274/378e9d19-58ac-4284-a794-478ede5187eb" alt="GovStack Logo" style="width:100%;"/></td>
-    <td width="80%">This is used for all developers of Consent BB to share guidelines, etc. The pages and sidebars on the right provide relevant project documentation. The project is part of an ITU project to deliver Consent BB as per Govstack specifications developed by iGrant.io together with Redpill Linpro (Sweden).</td>
+    <td width="80%">This contains all relevant information on the Govstack Consent Building Block. The project is part of an ITU project to deliver Consent BB as per Govstack specifications developed by iGrant.io together with Redpill Linpro (Sweden).</td>
   </tr>
 </table>
 
