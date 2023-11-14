@@ -1,30 +1,79 @@
+== External Release 2023.11.2 (15-Nov-2023) ==
+
+Note: This is the first-release towards Govstack. 
+
+{| class="wikitable"
+! colspan="2" | Component
+! Release No.
+! Repo
+|-
+| colspan="2" | OpenAPI Spec
+| [https://consent-bb-swagger.igrant.io/v2023.11.1/index.html 2023.11.1]
+| [https://consent-bb-swagger.igrant.io/ Main]
+|-
+| colspan="2" | Consent BB Server
+| [https://github.com/decentralised-dataexchange/bb-consent-api/releases/tag/2023.10.4 Coming-Soon]
+| [https://github.com/decentralised-dataexchange/bb-consent-api/ src]
+|-
+| colspan="2" | Admin Dashboard
+| [https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard/releases/tag/2023.11.1 Coming-Soon]
+| [https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard/ src]
+|-
+! rowspan="3" | Privacy Dashboard
+| WebClient
+| [https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard/releases/tag/2023.11.1 Coming-Soon]
+| [https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard/ src]
+|-
+| iOS SDK
+| [https://github.com/decentralised-dataexchange/bb-consent-ios-privacy-dashboard/releases/tag/2023.11.6 Coming-Soon]
+| [https://github.com/decentralised-dataexchange/bb-consent-ios-privacy-dashboard/ src]
+|-
+| Android SDK
+| [https://github.com/decentralised-dataexchange/bb-consent-android-privacy-dashboard/releases/tag/2023.11.1 Coming-Soon]
+| [https://github.com/decentralised-dataexchange/bb-consent-android-privacy-dashboard/ src]
+|-
+| colspan="2" | Reference App (Data4Diabetes)
+| [https://github.com/decentralised-dataexchange/data4diabetes-app/releases/tag/2023.11.2 Coming-Soon]
+| [https://github.com/decentralised-dataexchange/data4diabetes-app/ src]
+|}
+
 == External Release 2023.11.1 (8-Nov-2023) ==
 
 Note: This is a pre-release before the first major release on 15 November 2023. 
 
-{| class="wikitable" style="font-size: 70%;"
+{| class="wikitable"
 ! colspan="2" | Component
-! Release Number
+! Release No.
+! Repo
 |-
 | colspan="2" | OpenAPI Spec
 | [https://consent-bb-swagger.igrant.io/v2023.11.1/index.html 2023.11.1]
+| [https://consent-bb-swagger.igrant.io/ Main]
 |-
 | colspan="2" | Consent BB Server
 | [https://github.com/decentralised-dataexchange/bb-consent-api/releases/tag/2023.10.4 2023.10.6]
+| [https://github.com/decentralised-dataexchange/bb-consent-api/ src]
 |-
 | colspan="2" | Admin Dashboard
 | [https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard/releases/tag/2023.11.1 2023.11.1]
+| [https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard/ src]
 |-
 ! rowspan="3" | Privacy Dashboard
 | WebClient
 | NIL
+| NIL
 |-
 | iOS SDK
 | [https://github.com/decentralised-dataexchange/bb-consent-ios-privacy-dashboard/releases/tag/2023.11.6 2023.11.6]
+| [https://github.com/decentralised-dataexchange/bb-consent-ios-privacy-dashboard/ src]
 |-
 | Android SDK
 | [https://github.com/decentralised-dataexchange/bb-consent-android-privacy-dashboard/releases/tag/2023.11.1 2023.11.2]
+| [https://github.com/decentralised-dataexchange/bb-consent-android-privacy-dashboard/ src]
 |-
 | colspan="2" | Reference App (Data4Diabetes)
 | [https://github.com/decentralised-dataexchange/data4diabetes-app/releases/tag/2023.11.2 2023.11.2]
+| [https://github.com/decentralised-dataexchange/data4diabetes-app/ src]
 |}
+
+
