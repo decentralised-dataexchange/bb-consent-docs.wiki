@@ -50,7 +50,7 @@ Abstract: This is the developer guide to integrating the consent building block 
    * [2.1	Key actors and use cases](#21-key-actors-and-use-cases)
    * [2.2	Consent BB microservice architecture](#22-consent-bb-microservice-architecture)
    * [2.3	API authentication](#23-api-authentication)
-- [3.0	Server installation guideline](#30-server-installation-guideline)
+- [3.0	Server installation guideline](#30server-installation-guideline)
    * [3.1 Application programming interfaces (RESTful APIs)](#31-application-programming-interfaces-restful-apis)
       + [3.1.1 Keycloak](#311-keycloak)
       + [3.1.2 MongoDB](#312-mongodb)
