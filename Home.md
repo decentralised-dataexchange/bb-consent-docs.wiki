@@ -1,7 +1,8 @@
 <table>
   <tr>
-    <td><img src="https://github.com/decentralised-dataexchange/consent-dev-docs/assets/455274/378e9d19-58ac-4284-a794-478ede5187eb" alt="GovStack Logo"/></td>
-    <td>This is used for all developers of Consent BB to share guidelines, etc. The pages and sidebars on the right provide relevant project documentation. The project is part of an ITU contract project to deliver Consent BB as per Govstack specifications.</td>
+    <!-- Adjust the width here as needed -->
+    <td width="20%"><img src="https://github.com/decentralised-dataexchange/consent-dev-docs/assets/455274/378e9d19-58ac-4284-a794-478ede5187eb" alt="GovStack Logo" style="width:100%;"/></td>
+    <td width="80%">This is used for all developers of Consent BB to share guidelines, etc. The pages and sidebars on the right provide relevant project documentation. The project is part of an ITU contract project to deliver Consent BB as per Govstack specifications.</td>
   </tr>
 </table>
 
