@@ -11,7 +11,7 @@
 * [Consent BB Server](https://github.com/decentralised-dataexchange/bb-consent-api)
 * [Admin Dashboard](https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard)
 * Privacy Dashboard
-  * [WebClient](https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard)
+  * [WebClient](https://github.com/decentralised-dataexchange/bb-consent-privacy-dashboard)
   * [iOS SDK](https://github.com/decentralised-dataexchange/bb-consent-ios-privacy-dashboard)
   * [Android SDK](https://github.com/decentralised-dataexchange/bb-consent-android-privacy-dashboard)
 * [Reference App (Data4Diabetes)](https://github.com/decentralised-dataexchange/data4diabetes-app)
