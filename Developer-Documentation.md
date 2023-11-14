@@ -39,6 +39,14 @@ Abstract: This is the developer guide to integrating the consent building block 
    <td>Ready for pre-release, 8-Nov-2023
    </td>
   </tr>
+  <tr>
+   <td>v.1.1
+   </td>
+   <td>George, Lal
+   </td>
+   <td>GovStack delivery, 15-Nov-2023
+   </td>
+  </tr>
 </table>
 
 ## Table of Contents
@@ -50,17 +58,16 @@ Abstract: This is the developer guide to integrating the consent building block 
    * [2.1	Key actors and use cases](#21-key-actors-and-use-cases)
    * [2.2	Consent BB microservice architecture](#22-consent-bb-microservice-architecture)
    * [2.3	API authentication](#23-api-authentication)
-- [3.0	Server installation guideline](#30server-installation-guideline)
-   * [3.1 Application programming interfaces (RESTful APIs)](#31-application-programming-interfaces-restful-apis)
+- [3.0	Server installation guideline](#30-server-installation-guideline)
+   * [3.1 Application programming interface server](#31-application-programming-interface-server)
       + [3.1.1 Keycloak](#311-keycloak)
       + [3.1.2 MongoDB](#312-mongodb)
-   * [3.2 Administrative Dashboard](#32-administrative-dashboard)
-   * [3.3 Data Sharing UI](#33-data-sharing-ui)
-- [4.0 Client SDK integration guideline](#40-client-sdk-integration-guideline)
-   * [4.1 Privacy dashboard (Web client)](#41-privacy-dashboard-web-client)
-      + [4.1.1 Deployment from admin dashboard](#411-deployment-from-admin-dashboard)
-      + [4.1.2 Deploying the docker image to the Kubernetes cluster](#412-deploying-the-docker-image-to-the-kubernetes-cluster)
-   * [4.2 Privacy dashboard - mobile SDK (Android)](#42-privacy-dashboard---mobile-sdk-android)
+   * [3.2 Admin Dashboard](#32-admin-dashboard)
+- [4.0	Client SDK integration guideline](#40-client-sdk-integration-guideline)
+   * [4.1	Privacy dashboard (Web client)](#41-privacy-dashboard-web-client)
+      + [4.1.1	Deployment from admin dashboard](#411-deployment-from-admin-dashboard)
+      + [4.1.2	Deploying the docker image to the Kubernetes cluster](#412-deploying-the-docker-image-to-the-kubernetes-cluster)
+   * [4.2	Privacy dashboard - mobile SDK (Android)](#42-privacy-dashboard---mobile-sdk-android)
       + [4.2.1	Configuration](#421-configuration)
       + [4.2.2	Integration](#422-integration)
    * [4.3	Privacy dashboard - mobile SDK (iOS)](#43-privacy-dashboard---mobile-sdk-ios)
@@ -78,6 +85,9 @@ Abstract: This is the developer guide to integrating the consent building block 
       + [A.2.2 Integration in iOS](#a22-integration-in-ios)
 - [Appendix B: Postman API collection](#appendix-b-postman-api-collection)
 - [Appendix C: Admin configurations via the admin dashboard](#appendix-c-admin-configurations-via-the-admin-dashboard)
+- [Appendix D: Kubernetes deployment user guide](#appendix-d-kubernetes-deployment-user-guide)
+   * [D.1	Minimum Kubernetes deployment ](#d1-minimum-kubernetes-deployment)
+   * [D.2	Steps to deploy](#d2-steps-to-deploy)
 - [References](#references)
 
 # 1.0	Introduction
@@ -136,17 +146,19 @@ In the Consent BB microservice architecture, the authentication mechanisms confi
 
 # 3.0	Server installation guideline
 
-The Consent BB server can be deployed to a target Kubernetes infrastructure by applying the manifest files using **<code>kubectl</code></strong>. The installation includes deploying the following components:
+The server installation includes the following components to be deployed: 
 
-1. Consent BB API
-    * Keycloak
-    * MongoDB
+1. Application programming interface server
+    1. Keycloak
+    2. MongoDB
+    3. Data sharing UI component
 2. Administrative Dashboard
-3. Data Sharing UI
 
-## 3.1 Application programming interfaces (RESTful APIs)
+### 3.1 Application programming interface server
 
-The Application programming interface is an HTTP REST server written in Go. This instance is configured by passing a configuration file in JSON during the application startup. The different fields and values required in the configuration are given below. These parameters are defined in the config-development.json file. 
+The Consent BB server can be deployed to a target Kubernetes cluster by applying the manifest files using **<code>kubectl</code></strong>. Refer to [Appendix D](#appendix-d-kubernetes-deployment-user-guide-27) for details. 
+
+It is an HTTP REST server written in Go. This instance is configured by passing a configuration file in JSON during the application startup. The different fields and values required in the configuration are given below. These parameters are defined in the config-development.json file.
 
 <table>
   <tr>
@@ -317,10 +329,11 @@ Keycloak is an opensource tool for identity and access management. Consent BB le
 
 MongoDB is a NoSQL database Consent BB uses to store data agreements, consent records, policies, etc. MongoDB instance is configured using the Kubernetes manifest files provided.
 
-## 3.2 Administrative Dashboard
+### 3.2 Admin Dashboard
 
-The admin dashboard is a ReactJS-based portal for organisation admins to configure a consent BB instance. It is configured using the Kubernetes manifest files provided.
+The Admin Dashboard can be deployed to a target Kubernetes cluster by applying the manifest files using **<code>kubectl</code></strong>. Refer to [Appendix D](#appendix-d-kubernetes-deployment-user-guide-27) for details. 
 
+The admin dashboard is a ReactJS-based portal for organisation admins to configure a consent BB instance. It is configured using the Kubernetes manifest files provided. Follow the steps below to get the admin dashboard up and running locally.
 Follow the steps below to get the admin dashboard up and running locally.
 
 1. Clone this repository to your local server using `git clone`.
@@ -728,6 +741,42 @@ The table below summarises key Administrator tasks performed as part of the cons
    </td>
   </tr>
 </table>
+
+## Appendix D: Kubernetes deployment user guide
+
+### D.1	Minimum Kubernetes deployment 
+
+<table>
+  <tr>
+   <td>Number of nodes in the cluster
+   </td>
+   <td>2
+   </td>
+  </tr>
+  <tr>
+   <td>vCPU
+   </td>
+   <td>2 dedicated
+   </td>
+  </tr>
+  <tr>
+   <td>RAM 
+   </td>
+   <td>4GB
+   </td>
+  </tr>
+  <tr>
+   <td>Disk size
+   </td>
+   <td>100 GB
+   </td>
+  </tr>
+</table>
+
+### D.2	Steps to deploy
+
+Step 1: Revise the configuration file to your local configurations as per the installation guideline. 
+Step 2: Deploy the cluster with kubectl.
 
 # References
 
