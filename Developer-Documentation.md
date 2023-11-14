@@ -144,7 +144,7 @@ The software upgrade of the components can be done in a rolling fashion to ensur
 
 In the Consent BB microservice architecture, the authentication mechanisms confirm the identity of users or services to allow the use of APIs. It allows the configuration of OpenID-Connect-based ID providers for authentication. It provides a standardised method for user authentication through tokens, enhancing security and the user experience. JSON web tokens (JWT) ensure the integrity and authenticity of the information exchanged during authentication, strengthening the system's overall security posture. The reference implementation is configured using KeyCloak-based identity and access management (IAM) and accommodates third-party authentication integration. The Consent BB could also employ user authentication, part of the GovStack solution based on OpenID Connect. The API always expects the JWT token embedded in the API calls to identify the user and ensure the security of the Consent BB solution.
 
-# 3.0	Server installation guideline
+# 3.0 Server installation guideline
 
 The server installation includes the following components to be deployed: 
 
