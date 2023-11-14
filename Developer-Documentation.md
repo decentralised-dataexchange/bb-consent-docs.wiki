@@ -1,6 +1,6 @@
 # GovStack Consent BB - Developer documentation
 
-**Version** 1.0
+**Version** 1.1
 
 Abstract: This is the developer guide to integrating the consent building block into an application. This ensures user data is handled with transparency and adherence to regulatory standards. From an overview of the key components involved in Consent BB to installing and integrating, this document provides all the necessary resources to seamlessly embed and configure the Consent BB in an application.
 
@@ -24,14 +24,6 @@ Abstract: This is the developer guide to integrating the consent building block 
    </td>
   </tr>
   <tr>
-   <td>v0.9
-   </td>
-   <td>Kashish Malik, George Padayatti
-   </td>
-   <td>Ready for internal review, 24-Oct-2023
-   </td>
-  </tr>
-  <tr>
    <td>v1.0
    </td>
    <td>Lal Chandran
@@ -42,7 +34,7 @@ Abstract: This is the developer guide to integrating the consent building block 
   <tr>
    <td>v.1.1
    </td>
-   <td>George, Lal
+   <td>George Padayatti, Lal Chandran
    </td>
    <td>GovStack delivery, 15-Nov-2023
    </td>
