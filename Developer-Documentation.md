@@ -2,7 +2,7 @@
 
 **Version** 1.1
 
-Abstract: This is the developer guide to integrating the consent building block into an application. This ensures user data is handled with transparency and adherence to regulatory standards. From an overview of the key components involved in Consent BB to installing and integrating, this document provides all the necessary resources to seamlessly embed and configure the Consent BB in an application.
+**Abstract:** This is the developer guide to integrating the consent building block into an application. This ensures user data is handled with transparency and adherence to regulatory standards. From an overview of the key components involved in Consent BB to installing and integrating, this document provides all the necessary resources to seamlessly embed and configure the Consent BB in an application.
 
 ## Version History
 
