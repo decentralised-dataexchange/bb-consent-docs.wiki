@@ -16,19 +16,11 @@ Abstract: This is the developer guide to integrating the consent building block 
    </td>
   </tr>
   <tr>
-   <td>Draft
-   </td>
-   <td>Kashish Malik, George Padayatti
-   </td>
-   <td>Draft version, 10-Oct-2023
-   </td>
-  </tr>
-  <tr>
    <td>v1.0
    </td>
-   <td>Lal Chandran
+   <td>Kashish Malik, George Padayatti, Lal Chandran
    </td>
-   <td>Ready for pre-release, 8-Nov-2023
+   <td>Pre-release, 8-Nov-2023
    </td>
   </tr>
   <tr>
@@ -36,7 +28,7 @@ Abstract: This is the developer guide to integrating the consent building block 
    </td>
    <td>George Padayatti, Lal Chandran
    </td>
-   <td>GovStack delivery, 15-Nov-2023
+   <td>GovStack release, 15-Nov-2023
    </td>
   </tr>
 </table>
