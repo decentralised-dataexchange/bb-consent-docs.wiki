@@ -1,6 +1,9 @@
-![image](https://github.com/decentralised-dataexchange/consent-dev-docs/assets/455274/378e9d19-58ac-4284-a794-478ede5187eb) 
-
-This is used for all developers of Consent BB to share guidelines, etc. The pages and sidebars on the right provide relevant project documentation. The project is part of an ITU contract project to deliver Consent BB as per Govstack specifications. 
+<table>
+  <tr>
+    <td><img src="https://github.com/decentralised-dataexchange/consent-dev-docs/assets/455274/378e9d19-58ac-4284-a794-478ede5187eb" alt="GovStack Logo"/></td>
+    <td>This is used for all developers of Consent BB to share guidelines, etc. The pages and sidebars on the right provide relevant project documentation. The project is part of an ITU contract project to deliver Consent BB as per Govstack specifications.</td>
+  </tr>
+</table>
 
 ## Consent BB Components
 * [Govstack Consent BB API Specification](https://consent-bb-swagger.igrant.io)
