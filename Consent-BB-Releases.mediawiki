@@ -8,10 +8,10 @@
 | [https://consent-bb-swagger.igrant.io/v2023.11.1/index.html 2023.11.1]
 |-
 | colspan="2" | [https://github.com/decentralised-dataexchange/bb-consent-api/ '''Consent BB Server''']
-| [https://github.com/decentralised-dataexchange/bb-consent-api/releases/tag/2023.10.4 Coming-Soon]
+| [https://github.com/decentralised-dataexchange/bb-consent-api/releases/tag/2023.11.12 2023.11.12]
 |-
 | colspan="2" | [https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard/ '''Admin Dashboard''']
-| [https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard/releases/tag/2023.11.1 Coming-Soon]
+| [https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard/releases/tag/2023.11.5 2023.11.5]
 |-
 ! rowspan="3" | Privacy Dashboard
 | [https://github.com/decentralised-dataexchange/bb-consent-privacy-dashboard/ WebClient]
