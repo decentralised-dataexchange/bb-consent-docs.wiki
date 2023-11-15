@@ -23,13 +23,13 @@ Responsible: George Padayatti / Milan Joseph
 Timeline: August 20, 2023 - November 15, 2023
 
 Deliverables:
-* [D3.1.1 Developer documentation](https://docs.google.com/document/d/14BKXlKj8F30E9OsQainiUuZlz0285XxdoFQAmZ4TKwE/edit?usp=sharing) ([Online version](https://github.com/decentralised-dataexchange/bb-consent-docs/wiki/developer-documentation))
-* [D3.1.2 Test protocols](https://docs.google.com/spreadsheets/d/1sE--ZG9iRKihvomroFiwSKKVPADvMF01ylQXyel_lu8/edit?usp=sharing)
+* [D3.1.1 Developer documentation](https://docs.google.com/document/d/160NM2HreJ32ycEDsrVCgvScKi6p0wZ1lXQ8q9G_e19c/edit?usp=sharing) ([Online version](https://github.com/decentralised-dataexchange/bb-consent-docs/wiki/developer-documentation))
+* [D3.1.2 Test protocols](https://docs.google.com/spreadsheets/d/1VLPgnkJLyNPEdogJtJKTBz-bMqnYv8_au0Gxm1PujT8/edit?usp=sharing)
 
 Proposed ITU review dates:
 * Draft: 01-Nov: **DONE**
 * v1.0: 08-Nov **DONE**
-* v2.0: 15-Nov (Formal delivery)
+* v2.0: 15-Nov (Formal delivery) **DONE**
 
 # WP03b: Testing - Consent BB microservice
 
@@ -38,13 +38,13 @@ Responsible: Kashish Malik / George Padayatti
 Timeline: August 20, 2023 - November 15, 2023
 
 Deliverables:
-* [D3.2.1 Test results](https://docs.google.com/spreadsheets/d/1TyAMs6R9yN74trQN1XBFaP273ezGYWjGoeWl_wqJKhs/edit#gid=1431067370)
-* [D3.2.2 Validation protocol](https://docs.google.com/document/d/1IED-I9kvCVZgTzu-rVncFC_-KkOEQ7zH7fELgwrOdrA/edit?usp=sharing)
+* [D3.2.1 Test results](https://docs.google.com/spreadsheets/d/1KU5hXGITzjHx7oNpTgTEP9Qb0Nr-5VEIR1EIWxtDygY/edit?usp=sharing)
+* [D3.2.2 Validation protocol](https://docs.google.com/document/d/1Z5Hld02qUVIWJkLx7tcisYvfQwYu6AUgYS3jN75KuyQ/edit?usp=sharing )
 
 Proposed ITU review dates: 
 * Draft: 01-Nov: **DONE**
 * v1.0: 08-Nov (Internal review) **DONE**
-* v2.0: 15-Nov (Formal delivery)
+* v2.0: 15-Nov (Formal delivery) **DONE**
 
 # WP04: Verification and validation - Consent BB microservice
 
