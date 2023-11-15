@@ -331,10 +331,6 @@ The admin dashboard can now be accessed at [https://dashboard.bb-consent.dev](ht
 
 **Note:** If you have security issues with your browser, you may install a self-signed certificate from the [ConsentBB GitHub repo](https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard/blob/main/resources/ssl/development/scripts/docker-proxy/certs/ca.pem) as an alternative to fix the issue.
 
-## 3.3 Data Sharing UI
-
-Data sharing UI is a javascript package pluggable to an existing application to show data agreements to individuals and collect consents. 
-
 # 4.0 Client SDK integration guideline
 
 ## 4.1 Privacy dashboard (Web client)
