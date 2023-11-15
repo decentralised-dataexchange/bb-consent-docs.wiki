@@ -17,7 +17,7 @@
 * [Reference App (Data4Diabetes)](https://github.com/decentralised-dataexchange/data4diabetes-app)
 
 ## Consent BB Release
-All releases are published at https://github.com/decentralised-dataexchange/bb-consent-docs/wiki/consent-bb-releases. 
+All releases are published via the [release page](https://github.com/decentralised-dataexchange/bb-consent-docs/wiki/consent-bb-releases).
 
 ## Reference Links
 * [Govstack Consent BB](https://govstack.gitbook.io/bb-consent/)
