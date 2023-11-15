@@ -21,10 +21,10 @@
 | [https://github.com/decentralised-dataexchange/bb-consent-ios-privacy-dashboard/releases/tag/2023.11.6 Coming-Soon]
 |-
 | [https://github.com/decentralised-dataexchange/bb-consent-android-privacy-dashboard/ Android SDK]
-| [https://github.com/decentralised-dataexchange/bb-consent-android-privacy-dashboard/releases/tag/2023.11.1 Coming-Soon]
+| [https://github.com/decentralised-dataexchange/bb-consent-android-privacy-dashboard/releases/tag/2023.11.7 2023.11.7]
 |-
 | colspan="2" | [https://github.com/decentralised-dataexchange/data4diabetes-app/ '''Reference App (Data4Diabetes)''']
-| [https://github.com/decentralised-dataexchange/data4diabetes-app/releases/tag/2023.11.2 Coming-Soon]
+| [https://github.com/decentralised-dataexchange/data4diabetes-app/releases/tag/2023.11.2 2023.11.3]
 |}
 
 == External Release 2023.11.1 (8-Nov-2023) ==
