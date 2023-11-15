@@ -14,8 +14,8 @@
 | [https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard/releases/tag/2023.11.1 Coming-Soon]
 |-
 ! rowspan="3" | Privacy Dashboard
-| [https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard/ WebClient]
-| [https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard/releases/tag/2023.11.1 Coming-Soon]
+| [https://github.com/decentralised-dataexchange/bb-consent-privacy-dashboard/ WebClient]
+| [https://github.com/decentralised-dataexchange/bb-consent-privacy-dashboard/releases/tag/2023.11.4 2023.11.4]
 |-
 | [https://github.com/decentralised-dataexchange/bb-consent-ios-privacy-dashboard/ iOS SDK]
 | [https://github.com/decentralised-dataexchange/bb-consent-ios-privacy-dashboard/releases/tag/2023.11.6 Coming-Soon]
