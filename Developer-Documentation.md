@@ -71,7 +71,9 @@
 - [Appendix C: Admin configurations via the admin dashboard](#appendix-c-admin-configurations-via-the-admin-dashboard)
 - [Appendix D: Kubernetes deployment user guide](#appendix-d-kubernetes-deployment-user-guide)
    * [D.1	Minimum Kubernetes deployment ](#d1-minimum-kubernetes-deployment)
-   * [D.2	Steps to deploy](#d2-steps-to-deploy)
+   * [D.2	Kubernetes Cluster Pre-requisites](#d2-kubernetes-cluster-pre-requisites)
+   * [D.3	Software Pre-requisites](#d3-software-pre-requisites)
+   * [D.4	Steps to deploy](#d4-steps-to-deploy)
 - [References](#references)
 
 # 1.0	Introduction
@@ -724,7 +726,7 @@ The table below summarises key Administrator tasks performed as part of the cons
 
 ## Appendix D: Kubernetes deployment user guide
 
-### D.1	Minimum Kubernetes deployment 
+### D.1 Minimum Kubernetes deployment 
 
 <table>
   <tr>
@@ -753,10 +755,30 @@ The table below summarises key Administrator tasks performed as part of the cons
   </tr>
 </table>
 
-### D.2	Steps to deploy
+### D.2 Kubernetes Cluster Pre-requisites
 
-Step 1: Revise the configuration file to your local configurations as per the installation guideline. 
-Step 2: Deploy the cluster with kubectl.
+To expose HTTP or HTTPS traffic from the outside world to the building block, an ingress must be present in the cluster. Recommended ingress is Nginx ingress from Kubernetes. The TLS secret containing the SSL certificate must also be present to enable secure HTTPS communication. A namespace must be available to deploy the building block isolatedly.
+
+### D.3 Software Pre-requisites
+
+To ensure proper installation, install these pre-requisites manually:
+1. `Git`
+2. `Kubectl`
+3. `Helm`
+
+### D.4 Steps to deploy
+
+**Step 1:** Clone [this](https://github.com/decentralised-dataexchange/bb-consent-infrastructure/tree/main) repository containing the Kubernetes manifest files for Consent BB installation. The README.md file in the repository contains detailed instructions on deploying each component. This repository contains 5 folders:
+
+1. `keycloak`
+2. `mongo`
+3. `bb-consent-api`
+4. `bb-consent-admin-dashboard`
+5. `bb-consent-privacy-dashboard`
+
+**Step 2:** Each folder holds one file named `deploy.yaml` which contains manifests for Kubernetes deployment, service, ingress, config map, and persistent volume claims.
+**Step 3:** Make the changes to the manifests and apply them using `kubectl` by executing `kubectl apply -f deploy.yaml` command.
+**Step 4:** The building block should be up and running, and the deployment status can be checked using the `kubectl get pod -n &lt;namespace>` command.
 
 # References
 
