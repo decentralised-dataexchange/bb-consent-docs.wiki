@@ -78,6 +78,6 @@ Deliverables:
 * D6.2: Training sessions
 
 Proposed ITU training dates:
-* 4th, 5th and 6th March 2023
-* Back-Up: 7th and 8th March 2023
+* 4th, 5th and 6th March 2024
+* Back-Up: 7th and 8th March 2024
 
