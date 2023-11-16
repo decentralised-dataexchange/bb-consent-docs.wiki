@@ -31,6 +31,14 @@
    <td>GovStack release, 15-Nov-2023
    </td>
   </tr>
+  <tr>
+   <td>v.1.2
+   </td>
+   <td>George Padayatti, Lal Chandran
+   </td>
+   <td>Updated with docker release, 16-Nov-2023
+   </td>
+  </tr>
 </table>
 
 ## Table of Contents
@@ -306,6 +314,8 @@ Now, follow the steps below to get the ConsentBB API server up and running:
 
 The server is up and running now locally at [https://api.bb-consent.dev/v2](https://api.bb-consent.dev/v2). You can use openAPIs (Refer to [Appendix B](#appendix-b-postman-api-collection-24)) or the admin dashboard (Refer to Chapter [3.2 Administrative Dashboard](#3-2-administrative-dashboard-11)) to interact with the Consent BB API server instance.
 
+You may also run the docker image directly as described here: https://hub.docker.com/r/igrantio/bb-consent-api.
+
 ### 3.1.1 Keycloak
 
 Keycloak is an opensource tool for identity and access management. Consent BB leverages Keycloak for authentication of individuals and organisation admin. Keycloak instance is configured using the Kubernetes manifest files provided. You can use the trial keycloak instance or install a local instance from [https://www.keycloak.org/](https://www.keycloak.org/), as mentioned in prerequisites after step 2.
@@ -332,6 +342,8 @@ The admin dashboard can now be accessed at [https://dashboard.bb-consent.dev](ht
 
 **Note:** If you have security issues with your browser, you may install a self-signed certificate from the [ConsentBB GitHub repo](https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard/blob/main/resources/ssl/development/scripts/docker-proxy/certs/ca.pem) as an alternative to fix the issue.
 
+You may also run the docker image directly as described here: https://hub.docker.com/r/igrantio/bb-consent-admin-dashboard.
+
 # 4.0 Client SDK integration guideline
 
 ## 4.1 Privacy dashboard (Web client)
@@ -343,6 +355,8 @@ Technology stack: React.js and Typescript
 Version - According to release guidelines here.
 Repository: https://github.com/decentralised-dataexchange/bb-consent-privacy-dashboard
 ```
+
+You may run the docker image directly as described here: https://hub.docker.com/r/igrantio/bb-consent-privacy-dashboard.
 
 ### 4.1.1 Deployment from admin dashboard
 
