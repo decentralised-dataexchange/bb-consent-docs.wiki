@@ -283,7 +283,6 @@ In single-tenant mode, the application only supports a single organisation; in m
   </tr>
 </table>
 
-
 You can also run the API server locally or any server for internal tests by following the instructions below. Please refer to the README.md file in the[ Consent BB API server repository](https://github.com/decentralised-dataexchange/bb-consent-api) for the latest version. The prerequisites for getting the server up and running are as follows: 
 
 1. The Configuration file described above is filled in with all default parameters.
@@ -376,7 +375,7 @@ The privacy dashboard is available as a mobile SDK (Android) to manage consent f
   </tr>
 </table>
 
-### 4.2.1	Configuration
+### 4.2.1 Configuration
 
 Gradle:
 
@@ -394,7 +393,7 @@ Maven:
 </dependency>
 ```
 
-### 4.2.2	Integration
+### 4.2.2 Integration
 
 We can initiate the privacy dashboard by calling the below.
 
@@ -422,7 +421,7 @@ To enable Ask Me, we just need to add the following before the `start(this)`
 ```
 .enableAskMe()
 ```
-## 4.3	Privacy dashboard - mobile SDK (iOS)
+## 4.3 Privacy dashboard - mobile SDK (iOS)
 
 The privacy dashboard is available as mobile SDKs (iOS) to manage consent for the individual. These support multiple languages, English being the default. 
 
@@ -441,7 +440,7 @@ The privacy dashboard is available as mobile SDKs (iOS) to manage consent for th
   </tr>
 </table>
 
-### 4.3.1	Configuration
+### 4.3.1 Configuration
 
 PrivacyDashboardiOS is available through [CocoaPods](https://cocoapods.org/pods/PrivacyDashboardiOS). To install it, simply add the following line to your Podfile:
 
@@ -449,7 +448,7 @@ PrivacyDashboardiOS is available through [CocoaPods](https://cocoapods.org/pods/
 pod 'PrivacyDashboardiOS'
 ```
 
-### 4.3.2	Integration
+### 4.3.2 Integration
 
 We can initiate the privacy dashboard using the code below in the **ViewDidAppear** method to invoke the SDK.
 
@@ -481,7 +480,7 @@ BBConsentPrivacyDashboardiOS.shared.show(organisationId: <Org ID>, apiKey: <API 
 
 > **Note:** By default, this will be turned on.
 
-# 5.0	Developer workflows with APIs
+# 5.0 Developer workflows with APIs
 
 Once the consent BB server is installed and up and running as described in section [3.0 Server installation guideline](#3-0-server-installation-guideline-7), the application developer will need to integrate the SDKs either in the end-user mobile apps or end-user web application as described in section [4.0 Client SDK integration guideline](#4-0-client-sdk-integration-guideline-12). 
 
@@ -499,7 +498,7 @@ Consent may or may not be with data sharing. In cases where a DS (Data Source) n
 
 3. DS and DUS have deployed Consent BB: This is a combination of scenarios 1 and 2 where both parties store and manage consents. Only the DS screen is shown if the consent doesnt exist, and this is decided by the DUS application to ensure a seamless user experience. The DUS consent BB is updated based on the user interactions. Subsequent consents are managed by both parties (DS and DUS) using the privacy dashboard offline. An example is shown in Figure 4c.
 
-## 5.1	Pre-registration workflow
+## 5.1 Pre-registration workflow
 
 This section explains the end-user interaction when the client UI SDKs are integrated with the third-party applications (APPLICATION) during a pre-registration workflow. 
 
@@ -529,7 +528,7 @@ _Figure 05: The data agreement details screen shows if the user wishes for detai
 
 _Figure 06: The mobile version of data sharing and details screen._
 
-## 5.2	Post-registration workflow
+## 5.2 Post-registration workflow
 
 This section explains the end-user interaction when the client UI SDKs are integrated with the end applications (APPLICATION) during a post-registration workflow.
 
@@ -545,7 +544,7 @@ The steps in the post-registration workflow are below:
 4. If a consent record doesn't exist, the privacy dashboard shows the data sharing UI to the individual.
 5. And proceeds to repeat steps 3 to 5 in the pre-registration workflow.
 
-## 5.3	Consent verification workflow
+## 5.3 Consent verification workflow
 
 This section explains how the application performs consent verification by fetching consent records for an individual from the Consent BB.
 
@@ -558,17 +557,17 @@ The steps in the consent verification workflow are as given below:
 1. The application fetches the latest active consent record and signature for verification using the data agreement ID and individual ID. Typically, this is handled by a workflow function.
 2. The application checks if the consent exists and proceeds with the necessary action.
 
-# 6.0	API specifications
+# 6.0 API specifications
 
 The APIs are listed at [https://consent-bb-swagger.igrant.io](https://consent-bb-swagger.igrant.io/v2023.8.2/index.html). Appendix B provides information on using the developer API collections for tests.
 
 # Appendix A: Reference application - Data4Diabetes
 
-## A.1	Introduction
+## A.1 Introduction
 
 Empowering individuals with diabetes to take control of their health, Data4Diabetes is a cutting-edge app with decentralised capabilities. It serves as a powerful data intermediary within a secure dataspace ecosystem, connecting and sharing personal data from various sources to help individuals maintain their blood sugar levels in line with official recommendations. By leveraging a sophisticated Software Development Kit (SDK) that includes the 'Consent Building Block' (BB), Data4Diabetes allows users to determine what data they share based on MyData principles. This puts individuals in control of their personal health information while also providing the opportunity to contribute to valuable diabetes research. With a comprehensive framework that outlines principles, functions, and architectural components, this app ensures that personal data is managed lawfully and by the user's intent, ultimately promoting better diabetes management and data privacy.
 
-## A.2	Privacy dashboard integration
+## A.2 Privacy dashboard integration
 
 ### A.2.1 Integration in Android
 
