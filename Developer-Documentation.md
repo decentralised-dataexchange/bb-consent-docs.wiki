@@ -333,7 +333,7 @@ Follow the steps below to get the admin dashboard up and running locally.
 
 1. Clone this repository to your local server using `git clone`.
 2. Check out the latest release or any available release you wish to run.
-3. Modify the <code>.env</code></strong> file in the root folder to point to your Consent BB API server instance.
+3. Modify the <code>public/config/config.json</code> file attribute <code>baseUrl</code> in the root folder to point to the Consent BB API server instance.
 4. Execute <code>make setup</code>. This establishes the necessary dependencies and configurations for running the admin dashboard instance.
 5. Execute <code>make build</code>. The compiles and assembles source code into executable files or libraries, following the instructions specified in the Makefile of the admin dashboard instance.
 6. Execute <code>make <strong>run</strong></code>.  This executes a predefined set of instructions in the  Makefile to launch or run the compiled admin dashboard server instance.
