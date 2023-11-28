@@ -59,7 +59,7 @@ Deliverables:
 
 Responsible: David Goodman/ George Padayatti
 
-Timeline: December 20, 2023 - February 15, 2024
+Timeline: December 15, 2023 - February 15, 2024
 
 Deliverables:
 * D5.1: Alignment document
