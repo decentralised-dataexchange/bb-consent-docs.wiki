@@ -19,6 +19,9 @@
 ## Consent BB Release
 All releases are published via the [release page](https://github.com/decentralised-dataexchange/bb-consent-docs/wiki/consent-bb-releases).
 
+## Consent BB Developer Playground
+* https://github.com/decentralised-dataexchange/bb-consent-docs/tree/main/playground
+
 ## Reference Links
 * [Govstack Consent BB](https://govstack.gitbook.io/bb-consent/)
 * [Govstack Home](https://www.govstack.global/)
