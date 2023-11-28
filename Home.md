@@ -19,6 +19,10 @@
 ## Consent BB Release
 All releases are published via the [release page](https://github.com/decentralised-dataexchange/bb-consent-docs/wiki/consent-bb-releases).
 
+## Image Repositories
+* Docker: https://hub.docker.com/u/igrantio 
+* Helm chart: https://artifacthub.io/packages/helm/consentbb/consentbb
+
 ## Consent BB Developer Playground
 * https://github.com/decentralised-dataexchange/bb-consent-docs/tree/main/playground
 
