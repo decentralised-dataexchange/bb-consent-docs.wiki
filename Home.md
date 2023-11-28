@@ -24,7 +24,7 @@ All releases are published via the [release page](https://github.com/decentralis
 * Helm chart: https://artifacthub.io/packages/helm/consentbb/consentbb
 
 ## Consent BB Developer Playground
-* https://github.com/decentralised-dataexchange/bb-consent-docs/tree/main/playground
+* https://github.com/decentralised-dataexchange/bb-consent-playground
 
 ## Reference Links
 * [Govstack Consent BB](https://govstack.gitbook.io/bb-consent/)
