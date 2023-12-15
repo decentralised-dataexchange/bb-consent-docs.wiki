@@ -53,7 +53,10 @@ Responsible: David Goodman/ Philippe Page
 Timeline: November 15, 2023 - December 15, 2023
 
 Deliverables:
-* D4 Verification and validation results (against protocol in WP03)
+* [D4 Verification and validation results (against protocol in WP03)](https://drive.google.com/file/d/1NPAWD0nVzEfC5S9vp6yRoyl2rtLJBH5K/view?usp=sharing)
+
+Delivery
+* v1.0: 15-Dec (Formal delivery) **DONE**
  
 # WP05: Sandbox integration - Consent BB microservice
 
