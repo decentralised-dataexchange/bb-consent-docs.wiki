@@ -1,3 +1,32 @@
+== External Release 2023.12.2 (18-Dec-2023) ==
+
+{| class="wikitable"
+! colspan="2" | Component
+! Release No.
+|-
+| colspan="2" | [https://github.com/decentralised-dataexchange/bb-consent-docs/tree/main/openapi '''OpenAPI Spec''']
+| [https://consent-bb-swagger.igrant.io/v2023.11.1/index.html 2023.11.1]
+|-
+| colspan="2" | [https://github.com/decentralised-dataexchange/bb-consent-api/ '''Consent BB Server''']
+| [https://github.com/decentralised-dataexchange/bb-consent-api/releases/tag/2023.12.2 2023.12.2]
+|-
+| colspan="2" | [https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard/ '''Admin Dashboard''']
+| [https://github.com/decentralised-dataexchange/bb-consent-admin-dashboard/releases/tag/2023.11.16 2023.11.16]
+|-
+! rowspan="3" | Privacy Dashboard
+| [https://github.com/decentralised-dataexchange/bb-consent-privacy-dashboard/ WebClient]
+| [https://github.com/decentralised-dataexchange/bb-consent-privacy-dashboard/releases/tag/2023.11.6 2023.11.6]
+|-
+| [https://github.com/decentralised-dataexchange/bb-consent-ios-privacy-dashboard/ iOS SDK]
+| [https://github.com/decentralised-dataexchange/bb-consent-ios-privacy-dashboard/releases/tag/2023.11.10 2023.11.10]
+|-
+| [https://github.com/decentralised-dataexchange/bb-consent-android-privacy-dashboard/ Android SDK]
+| [https://github.com/decentralised-dataexchange/bb-consent-android-privacy-dashboard/releases/tag/2023.11.7 2023.11.7]
+|-
+| colspan="2" | [https://github.com/decentralised-dataexchange/data4diabetes-app/ '''Reference App (Data4Diabetes)''']
+| [https://github.com/decentralised-dataexchange/data4diabetes-app/releases/tag/2023.12.1 2023.12.1]
+|}
+
 == External Release 2023.11.2 (15-Nov-2023) ==
 
 {| class="wikitable"
