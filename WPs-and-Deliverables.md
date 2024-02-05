@@ -62,13 +62,11 @@ Delivery
 
 Responsible: David Goodman/ George Padayatti
 
-Timeline: December 15, 2023 - February 15, 2024
+Timeline: December 15, 2023 - February 05, 2024 (Done)
 
 Deliverables:
-* D5.1: Alignment document
-* D5.2: Sandbox user documentation
-
-Proposed ITU review date: February 8, 2024
+* [D5.1: Alignment document](https://drive.google.com/file/d/1Tt1KJRUUhAWm-dCylBvWJ2RQewCPo5sJ/view?usp=drive_link)
+* [D5.2: Sandbox user documentation](https://drive.google.com/file/d/1_D2MDuyNsxBSV2BWDyAjneloD5G28UjH/view?usp=drive_link)
 
 # WP06: Training - Consent BB microservice
 
