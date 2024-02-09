@@ -68,6 +68,9 @@ Deliverables:
 * [D5.1: Alignment document](https://drive.google.com/file/d/1Tt1KJRUUhAWm-dCylBvWJ2RQewCPo5sJ/view?usp=drive_link)
 * [D5.2: Sandbox user documentation](https://drive.google.com/file/d/1_D2MDuyNsxBSV2BWDyAjneloD5G28UjH/view?usp=drive_link)
 
+Delivery
+* v1.0: 05-Feb (Formal delivery) **DONE**
+
 # WP06: Training - Consent BB microservice
 
 Responsible:  David Goodman/ Lotta Lundin
