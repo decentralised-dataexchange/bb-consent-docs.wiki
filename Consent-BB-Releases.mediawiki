@@ -18,7 +18,7 @@
 | [https://github.com/decentralised-dataexchange/bb-consent-privacy-dashboard/releases/tag/2023.11.6 2023.11.6]
 |-
 | [https://github.com/decentralised-dataexchange/bb-consent-ios-privacy-dashboard/ iOS SDK]
-| [https://github.com/decentralised-dataexchange/bb-consent-ios-privacy-dashboard/releases/tag/2023.11.10 2023.11.10]
+| [https://github.com/decentralised-dataexchange/bb-consent-ios-privacy-dashboard/releases/tag/2024.02.1 2024.02.1]
 |-
 | [https://github.com/decentralised-dataexchange/bb-consent-android-privacy-dashboard/ Android SDK]
 | [https://github.com/decentralised-dataexchange/bb-consent-android-privacy-dashboard/releases/tag/2024.01.1 2024.01.1]
