@@ -78,10 +78,13 @@ Responsible:  David Goodman/ Lotta Lundin
 Timeline: Jan 15, 2024 - March 15, 2024
 
 Deliverables:
-* D6.1: Training manual
-* D6.2: Training sessions
+* [D6.1: Training manual](https://drive.google.com/file/d/1e-YzS2PdJ-johOxbZ7X4xZFou3ZpvIE-/view?usp=sharing)
+* D6.2: Training sessions (Handled via Motto)
 
 Proposed ITU training dates:
 * 4th, 5th and 6th March 2024
 * Back-Up: 7th and 8th March 2024
+
+Delivery
+* v1.0: 01-March (Formal delivery) **DONE**
 
