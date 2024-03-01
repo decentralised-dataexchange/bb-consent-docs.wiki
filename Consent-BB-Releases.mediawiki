@@ -24,7 +24,7 @@
 | [https://github.com/decentralised-dataexchange/bb-consent-android-privacy-dashboard/releases/tag/2024.01.1 2024.01.1]
 |-
 | colspan="2" | [https://github.com/decentralised-dataexchange/data4diabetes-app/ '''Reference App (Data4Diabetes)''']
-| [https://github.com/decentralised-dataexchange/data4diabetes-app/releases/tag/2024.02.1 2024.02.1]
+| [https://github.com/decentralised-dataexchange/data4diabetes-app/releases/tag/2024.02.2 2024.02.2]
 |}
 
 == External Release 2024.02.5 (05-Feb-2024) ==
