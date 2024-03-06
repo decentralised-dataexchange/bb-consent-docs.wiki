@@ -7,7 +7,7 @@ Responsible: Lal Chandran / David Goodman
 Timeline: August 1, 2023 - September 1, 2023
 
 Deliverables (Requires access permission):
-* [D2.1: SW Specification document with architecture](https://docs.google.com/document/d/1GVhaRLuYnpuloVmKW2mPgdlfgwtMDcwsD_EDLBYF_gY/edit?usp=sharing)
+* [D2.1: SW Specification document with architecture](Govstack Consent BB SW Design Specification: Available at: https://drive.google.com/file/d/14nMnhncHG3fz5b2HNPZGJ4CWTft8oP2B/view?usp=sharing)
 * [D2.2: Key wireframes](https://docs.google.com/presentation/d/1_SIZXU08LO6OfGONaAZyhFttNIUbm2BWPmHmsy7mHTg/edit?usp=sharing)
 * [D2.3: Test plan and strategy](https://docs.google.com/document/d/1xmpUPBRX50YZLpo-AEb5KhmA7z9csdreQp2bWUuWIQA/edit?usp=sharing)
 
