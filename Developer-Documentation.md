@@ -45,7 +45,7 @@
 
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
 
-- [1.0	Introduction](#10-introduction)
+- [1.0	Introduction](#10introduction)
 - [2.0	System architecture](#20-system-architecture)
    * [2.1	Key actors and use cases](#21-key-actors-and-use-cases)
    * [2.2	Consent BB microservice architecture](#22-consent-bb-microservice-architecture)
